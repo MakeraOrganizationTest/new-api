@@ -1043,8 +1043,6 @@
     "Bulk actions for {{count}} selected records": "Групповые действия для {{count}} записей",
     "by": "от",
     "By category": "По категориям",
-    "By clicking sign in, you agree to our": "Нажимая «Войти», вы соглашаетесь с нашими",
-    "By creating an account, you agree to our": "Создавая аккаунт, вы соглашаетесь с нашими",
     "By model author": "По автору модели",
     "By month": "По месяцам",
     "By quota": "По квоте",
@@ -3651,12 +3649,6 @@
     "Language preferences sync across your signed-in devices and affect API error messages.": "Языковые настройки синхронизируются на всех ваших устройствах после входа и влияют на язык сообщений об ошибках API.",
     "Last 1 day": "За 1 день",
     "Last 24h usage": "Расход за 24ч",
-    "Last 30 days": "Последние 30 дней",
-    "Last 30 days uptime": "Доступность за 30 дней",
-    "Last 7 days": "Последние 7 дней",
-    "Last 30 days": "За 30 дней",
-    "Last 30 days uptime": "Доступность за 30 дней",
-    "Last 7 days": "За 7 дней",
     "Last active {{time}} · Expires {{expires}}": "Последняя активность: {{time}} · Истекает: {{expires}}",
     "Last check time": "Время последней проверки",
     "Last detected addable models": "Последние обнаруженные модели для добавления",
@@ -7927,8 +7919,6 @@
     "Zhipu GLM": "Zhipu GLM",
     "Zhipu V4": "Zhipu V4",
     "Zoom": "Zoom",
-    "By clicking sign in, you agree to our": "Нажимая «Войти», вы соглашаетесь с нашими",
-    "By creating an account, you agree to our": "Создавая аккаунт, вы соглашаетесь с нашими",
     "Granted quota to {{succeeded}} users, {{skipped}} skipped, {{failed}} failed": "Квота начислена {{succeeded}} пользователям, пропущено: {{skipped}}, ошибок: {{failed}}",
     "Failed to grant quota": "Не удалось начислить квоту",
     "All enabled users": "Все активные пользователи",
@@ -7949,8 +7939,13 @@
     "Confirm batch grant": "Подтвердите массовое начисление",
     "Batch quota grant: {{succeeded}} succeeded, {{skipped}} skipped, {{failed}} failed": "Массовое начисление квоты: успешно {{succeeded}}, пропущено {{skipped}}, ошибок {{failed}}",
     "Remark is too long": "Примечание слишком длинное",
-    "No users match the selected scope": "Нет пользователей в выбранной области"
+    "No users match the selected scope": "Нет пользователей в выбранной области",
     "Plugin routes": "Маршруты плагина",
-    "{{on}} of {{total}} on": "Включено {{on}} из {{total}}"
+    "{{on}} of {{total}} on": "Включено {{on}} из {{total}}",
+    "By clicking sign in, you agree to our": "Нажимая «Войти», вы соглашаетесь с нашими",
+    "By creating an account, you agree to our": "Создавая аккаунт, вы соглашаетесь с нашими",
+    "Last 30 days": "За 30 дней",
+    "Last 30 days uptime": "Доступность за 30 дней",
+    "Last 7 days": "За 7 дней"
   }
 }

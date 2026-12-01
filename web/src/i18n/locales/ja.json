@@ -1043,8 +1043,6 @@
     "Bulk actions for {{count}} selected records": "選択した {{count}} 件への一括操作",
     "by": "によって",
     "By category": "カテゴリ別",
-    "By clicking sign in, you agree to our": "サインインをクリックすると、以下に同意したことになります：",
-    "By creating an account, you agree to our": "アカウントを作成すると、以下に同意したことになります：",
     "By model author": "モデル提供者別",
     "By month": "月単位",
     "By quota": "クォータ別",
@@ -3651,12 +3649,6 @@
     "Language preferences sync across your signed-in devices and affect API error messages.": "言語設定はログイン中のすべてのデバイスで同期され、API のエラーメッセージ言語にも反映されます。",
     "Last 1 day": "過去 1 日",
     "Last 24h usage": "直近24時間の使用量",
-    "Last 30 days": "過去 30 日間",
-    "Last 30 days uptime": "直近 30 日の稼働率",
-    "Last 7 days": "過去 7 日間",
-    "Last 30 days": "過去 30 日",
-    "Last 30 days uptime": "直近 30 日の稼働率",
-    "Last 7 days": "過去 7 日",
     "Last active {{time}} · Expires {{expires}}": "最終利用 {{time}} · 有効期限 {{expires}}",
     "Last check time": "最終チェック時刻",
     "Last detected addable models": "最後に検出された追加可能モデル",
@@ -7927,8 +7919,6 @@
     "Zhipu GLM": "Zhipu GLM",
     "Zhipu V4": "Zhipu V 4",
     "Zoom": "ズーム",
-    "By clicking sign in, you agree to our": "サインインをクリックすると、以下に同意したことになります：",
-    "By creating an account, you agree to our": "アカウントを作成すると、以下に同意したことになります：",
     "Granted quota to {{succeeded}} users, {{skipped}} skipped, {{failed}} failed": "{{succeeded}} 人のユーザーにクォータを付与しました（スキップ {{skipped}} 人、失敗 {{failed}} 人）",
     "Failed to grant quota": "クォータの付与に失敗しました",
     "All enabled users": "有効なすべてのユーザー",
@@ -7949,8 +7939,13 @@
     "Confirm batch grant": "一括付与の確認",
     "Batch quota grant: {{succeeded}} succeeded, {{skipped}} skipped, {{failed}} failed": "クォータ一括付与：成功 {{succeeded}} 人、スキップ {{skipped}} 人、失敗 {{failed}} 人",
     "Remark is too long": "備考が長すぎます",
-    "No users match the selected scope": "選択した範囲に該当するユーザーがいません"
+    "No users match the selected scope": "選択した範囲に該当するユーザーがいません",
     "Plugin routes": "プラグインルート",
-    "{{on}} of {{total}} on": "{{total}} 件中 {{on}} 件オン"
+    "{{on}} of {{total}} on": "{{total}} 件中 {{on}} 件オン",
+    "By clicking sign in, you agree to our": "サインインをクリックすると、以下に同意したことになります：",
+    "By creating an account, you agree to our": "アカウントを作成すると、以下に同意したことになります：",
+    "Last 30 days": "過去 30 日",
+    "Last 30 days uptime": "直近 30 日の稼働率",
+    "Last 7 days": "過去 7 日"
   }
 }

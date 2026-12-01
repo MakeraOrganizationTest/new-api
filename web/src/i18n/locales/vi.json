@@ -1043,8 +1043,6 @@
     "Bulk actions for {{count}} selected records": "Thao tác hàng loạt cho {{count}} bản ghi đã chọn",
     "by": "by",
     "By category": "Theo danh mục",
-    "By clicking sign in, you agree to our": "Bằng cách nhấp đăng nhập, bạn đồng ý với",
-    "By creating an account, you agree to our": "Bằng cách tạo tài khoản, bạn đồng ý với",
     "By model author": "Theo nhà phát triển mô hình",
     "By month": "Theo tháng",
     "By quota": "Theo hạn ngạch",
@@ -7924,8 +7922,6 @@
     "Zhipu GLM": "Zhipu GLM",
     "Zhipu V4": "Zhipu V4",
     "Zoom": "Zoom",
-    "By clicking sign in, you agree to our": "Bằng cách nhấp đăng nhập, bạn đồng ý với",
-    "By creating an account, you agree to our": "Bằng cách tạo tài khoản, bạn đồng ý với",
     "Granted quota to {{succeeded}} users, {{skipped}} skipped, {{failed}} failed": "Đã cấp hạn mức cho {{succeeded}} người dùng, bỏ qua {{skipped}}, thất bại {{failed}}",
     "Failed to grant quota": "Cấp hạn mức thất bại",
     "All enabled users": "Tất cả người dùng đang bật",
@@ -7946,8 +7942,10 @@
     "Confirm batch grant": "Xác nhận cấp hàng loạt",
     "Batch quota grant: {{succeeded}} succeeded, {{skipped}} skipped, {{failed}} failed": "Cấp hạn mức hàng loạt: thành công {{succeeded}}, bỏ qua {{skipped}}, thất bại {{failed}}",
     "Remark is too long": "Ghi chú quá dài",
-    "No users match the selected scope": "Không có người dùng nào trong phạm vi đã chọn"
+    "No users match the selected scope": "Không có người dùng nào trong phạm vi đã chọn",
     "Plugin routes": "Tuyến của plugin",
-    "{{on}} of {{total}} on": "Đã bật {{on}}/{{total}}"
+    "{{on}} of {{total}} on": "Đã bật {{on}}/{{total}}",
+    "By clicking sign in, you agree to our": "Bằng cách nhấp đăng nhập, bạn đồng ý với",
+    "By creating an account, you agree to our": "Bằng cách tạo tài khoản, bạn đồng ý với"
   }
 }
